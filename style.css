@@ -190,14 +190,13 @@ footer {
 
 .hero {
     aspect-ratio: auto;
-    max-width: 600px;
-    margin: 0 auto;
+    max-width: 100%;
+    weight: 100%;
 }
 
 .hero img {
     weight: 100%;
-    height: auto;
-    object-fit: contain;
+    height: auto
 }
 
 .demo-label {
