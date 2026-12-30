@@ -189,7 +189,13 @@ footer {
 }
 
 .hero {
-    aspect-ratio: 1.95;
+    aspect-ratio: auto;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero img {
+    height: auto;
 }
 
 .demo-label {
