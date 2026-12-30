@@ -195,7 +195,9 @@ footer {
 }
 
 .hero img {
+    weight: 100%;
     height: auto;
+    object-fit: contain;
 }
 
 .demo-label {
