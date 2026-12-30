@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victoria — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка завжди залишається вгорі. Посилання ведуть до розділів цієї сторінки. -->
+    <header>
+        <a class="logo" href="#home">VICTORIA<small>PORTFOLIO</small></a>
+        <div class="header-right">
+            <!-- Мови: дві версії однієї сторінки використовують спільний CSS. -->
+            <div class="languages">
+                <a href="index.html" class="current" aria-current="page">UA</a>
+                <span>/</span>
+                <a href="en.html">EN</a>
+            </div>
+            <details class="menu">
+                <summary>☰ МЕНЮ</summary>
+                <nav aria-label="МЕНЮ">
+                    <a href="#home">01 · Головна</a>
+                    <a href="video.html">02 · Відеороботи</a>
+                    <a href="theater.html">03 · Театр</a>
+                    <a href="voice.html">04 · Озвучення</a>
+                    <a href="#about">05 · Про мене / Контакти</a>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main id="home">
+        <!-- Перший екран: ім'я, головний портрет і підпис. Зображення замінюється у папці assets. -->
+        <section>
+            <p class="eyebrow">ТВОРЧЕ ПОРТФОЛІО</p>
+            <h1>VICTORIA</h1>
+            <p class="roles">Акторка · Дикторка · Авторка відео</p>
+            <div class="media hero">
+                <img src="assets/portrait-demo.jpg" alt="Портрет у світлі">
+                <span class="demo-label">ДЕМОНСТРАЦІЙНИЙ КАДР</span>
+            </div>
+            <div class="caption">
+                <div>
+                    <h3>Портрет у світлі</h3>
+                    <p>Чорно-білий студійний портрет · 2026</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Короткий вступ між головним фото та відеороботами. -->
+        <section class="intro" id="about">
+            <h2>Про мене</h2>
+            <div>
+                <p>Я розповідаю історії через голос, рух і кадр. Працюю на стику театру, кіно та візуального мистецтва — там, де тиша говорить не менше за слова.</p>
+                <!-- Розгорнута біографія відкривається нативним HTML. -->
+                <details class="about-details">
+                    <summary class="button">Більше про мене ↗</summary>
+                    <p>Мене захоплюють людські історії та непомітні деталі, з яких народжується персонаж. У кадрі й на сцені шукаю щирість, а в озвученні — живу інтонацію та ритм. Відкрита до співпраці у короткометражних фільмах, театральних постановках, голосових і творчих проєктах.</p>
+                    <h3>Контакти</h3>
+                    <p>victoria@example.com</p>
+                    <!-- <a href="mailto:your@email.com">your@email.com</a> -->
+                </details>
+            </div>
+        </section>
+
+        <!-- Розділювач та повторна навігація під вступним блоком «Про мене». -->
+        <nav class="section-nav" aria-label="Навігація за розділами">
+            <a class="button" href="#home">Головна ↗</a>
+            <a class="button" href="video.html">Відеороботи ↗</a>
+            <a class="button" href="theater.html">Театр ↗</a>
+            <a class="button" href="voice.html">Озвучення ↗</a>
+            <a class="button" href="#about">Про мене / Контакти ↗</a>
+        </nav>
+
+        <!-- Три основні відео. Файлів відео ще немає, лише постери. -->
+        <section id="videos">
+            <h2>Вибрані роботи</h2>
+            <!-- Відеоробота 01: замініть постер, додайте посилання на відео та оновіть підпис. -->
+            <article id="video-01">
+                <div class="media" id="player-01">
+                    <video controls playsinline preload="none" poster="assets/video-01-demo.jpg" aria-label="Між світлом і тінню">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Відео ще не додано</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Акторський шоуріл · 2026</p>
+                        <h3>Між світлом і тінню</h3>
+                        <p>Добірка контрастних сцен: від тихого внутрішнього монологу до емоційного діалогу. Робота з поглядом, паузою та близьким планом.</p>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- Відеоробота 02: замініть постер, додайте посилання на відео та оновіть підпис. -->
+            <article id="video-02">
+                <div class="media" id="player-02">
+                    <video controls playsinline preload="none" poster="assets/video-02-demo.jpg" aria-label="Голос після дощу">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Відео ще не додано</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Дикторська робота · 2026</p>
+                        <h3>Голос після дощу</h3>
+                        <p>Коротка атмосферна історія з голосом за кадром. М’яка інтонація, природний темп і відчуття простору.</p>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- Відеоробота 03: замініть постер, додайте посилання на відео та оновіть підпис. -->
+            <article id="video-03">
+                <div class="media" id="player-03">
+                    <video controls playsinline preload="none" poster="assets/video-03-demo.jpg" aria-label="Там, де море мовчить">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Відео ще не додано</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Авторське відео · 2026</p>
+                        <h3>Там, де море мовчить</h3>
+                        <p>Візуальна замальовка про відстань і спокій. Мінімалістичний монтаж, природне світло та повільний ритм кадру.</p>
+                    </div>
+
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Нижня частина: позначка демонстраційних матеріалів. -->
+    <footer>
+        <p>© VICTORIA · Демо: фото та описи вигадані, не справжні роботи Вікторії.</p>
+
+    </footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voiceover — Victoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка завжди залишається вгорі. Посилання ведуть до розділів цієї сторінки. -->
+    <header>
+        <a class="logo" href="en.html">VICTORIA<small>PORTFOLIO</small></a>
+        <div class="header-right">
+            <!-- Мови: дві версії однієї сторінки використовують спільний CSS. -->
+            <div class="languages">
+                <a href="voice.html">UA</a>
+                <span>/</span>
+                <a href="voice-en.html" class="current" aria-current="page">EN</a>
+            </div>
+            <details class="menu">
+                <summary>☰ MENU</summary>
+                <nav aria-label="MENU">
+                    <a href="en.html">01 · Home</a>
+                    <a href="video-en.html">02 · Video work</a>
+                    <a href="theater-en.html">03 · Theatre</a>
+                    <a href="voice-en.html">04 · Voiceover</a>
+                    <a href="en.html#about">05 · About / Contact</a>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <!-- Початок окремої сторінки: назва напряму та список робіт. -->
+        <section class="category">
+            <p class="eyebrow">VICTORIA / PORTFOLIO</p>
+            <h1 class="category-title">Voiceover</h1>
+            <p class="roles">Voice acting, expressive narration and voice-over work.</p>
+            <p class="eyebrow">Choose a project</p>
+            <nav class="work-choice" aria-label="Choose a project">
+                <a class="button" href="#work-1">A voice after the rain ↗</a>
+                <a class="button" href="#work-2">A quiet morning ↗</a>
+                <a class="button" href="#work-3">A story off-screen ↗</a>
+            </nav>
+        </section>
+
+        <!-- Відеороботи цього напряму. Вони не залежать від головної сторінки. -->
+        <section>
+            <!-- Робота 1: постер, місце для відео, назва та короткий опис. -->
+            <article id="work-1">
+                <div class="media">
+                    <video controls playsinline preload="none" poster="assets/video-02-demo.jpg" aria-label="A voice after the rain">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Video not added yet</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Voice work · 2026</p>
+                        <h3>A voice after the rain</h3>
+                        <p>An atmospheric short story told through voice-over. Soft delivery, natural pacing and a sense of space.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Робота 2: постер, місце для відео, назва та короткий опис. -->
+            <article id="work-2">
+                <div class="media">
+                    <video controls playsinline preload="none" poster="assets/photo-editorial.jpg" aria-label="A quiet morning">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Video not added yet</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Expressive narration · 2026</p>
+                        <h3>A quiet morning</h3>
+                        <p>A short excerpt with a gentle, natural delivery.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Робота 3: постер, місце для відео, назва та короткий опис. -->
+            <article id="work-3">
+                <div class="media">
+                    <video controls playsinline preload="none" poster="assets/video-03-demo.jpg" aria-label="A story off-screen">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Video not added yet</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Voice demo · 2026</p>
+                        <h3>A story off-screen</h3>
+                        <p>An example of expressive delivery, pacing and pauses.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Нижня частина та посилання на головну сторінку. -->
+    <footer>
+        <p>© VICTORIA · Demo: example titles and material, not actual credits.</p>
+        <a class="button" href="en.html">← Home</a>
+    </footer>
+</body>
+</html>

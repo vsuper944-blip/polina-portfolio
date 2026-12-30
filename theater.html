@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Театр — Victoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка завжди залишається вгорі. Посилання ведуть до розділів цієї сторінки. -->
+    <header>
+        <a class="logo" href="index.html">VICTORIA<small>PORTFOLIO</small></a>
+        <div class="header-right">
+            <!-- Мови: дві версії однієї сторінки використовують спільний CSS. -->
+            <div class="languages">
+                <a href="theater.html" class="current" aria-current="page">UA</a>
+                <span>/</span>
+                <a href="theater-en.html">EN</a>
+            </div>
+            <details class="menu">
+                <summary>☰ МЕНЮ</summary>
+                <nav aria-label="МЕНЮ">
+                    <a href="index.html">01 · Головна</a>
+                    <a href="video.html">02 · Відеороботи</a>
+                    <a href="theater.html">03 · Театр</a>
+                    <a href="voice.html">04 · Озвучення</a>
+                    <a href="index.html#about">05 · Про мене / Контакти</a>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <!-- Початок окремої сторінки: назва напряму та список робіт. -->
+        <section class="category">
+            <p class="eyebrow">VICTORIA / PORTFOLIO</p>
+            <h1 class="category-title">Театр</h1>
+            <p class="roles">Відеозаписи сцен, постановок і репетиційних етюдів.</p>
+            <p class="eyebrow">Обрати роботу</p>
+            <nav class="work-choice" aria-label="Обрати роботу">
+                <a class="button" href="#work-1">Між світлом і тінню ↗</a>
+                <a class="button" href="#work-2">Кімната без годинника ↗</a>
+                <a class="button" href="#work-3">До третього дзвінка ↗</a>
+            </nav>
+        </section>
+
+        <!-- Відеороботи цього напряму. Вони не залежать від головної сторінки. -->
+        <section>
+            <!-- Робота 1: постер, місце для відео, назва та короткий опис. -->
+            <article id="work-1">
+                <div class="media">
+                    <video controls playsinline preload="none" poster="assets/video-01-demo.jpg" aria-label="Між світлом і тінню">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Відео ще не додано</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Акторський шоуріл · 2026</p>
+                        <h3>Між світлом і тінню</h3>
+                        <p>Добірка контрастних сцен: від тихого внутрішнього монологу до емоційного діалогу. Робота з поглядом, паузою та близьким планом.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Робота 2: постер, місце для відео, назва та короткий опис. -->
+            <article id="work-2">
+                <div class="media">
+                    <video controls playsinline preload="none" poster="assets/theatre-stage.jpg" aria-label="Кімната без годинника">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Відео ще не додано</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Сценічна робота · 2026</p>
+                        <h3>Кімната без годинника</h3>
+                        <p>Фрагмент камерної вистави про пам’ять і вибір.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Робота 3: постер, місце для відео, назва та короткий опис. -->
+            <article id="work-3">
+                <div class="media">
+                    <video controls playsinline preload="none" poster="assets/theatre-backstage.jpg" aria-label="До третього дзвінка">
+                        <!-- <source src="https://example.com/video.mp4" type="video/mp4"> -->
+                    </video>
+                    <span class="demo-label">Відео ще не додано</span>
+                </div>
+                <div class="caption">
+                    <div>
+                        <p class="eyebrow">Репетиційний етюд · 2026</p>
+                        <h3>До третього дзвінка</h3>
+                        <p>Робота з текстом, пластикою та присутністю на сцені.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Нижня частина та посилання на головну сторінку. -->
+    <footer>
+        <p>© VICTORIA · Демо: приклади назв і матеріалів, не справжні роботи Вікторії.</p>
+        <a class="button" href="index.html">← Головна</a>
+    </footer>
+</body>
+</html>
